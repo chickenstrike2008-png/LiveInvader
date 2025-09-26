@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifeInvader Login</title>
+<style>
+  body {
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+    /* Hintergrundbild */
+    background-image: url('images.jpeg'); /* Dein Bild hier */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+
+  /* Text oben rechts */
+  .top-text {
+    position: absolute;
+    top:20px;
+   left:0%;
+    color: white;
+    font-size:18px;
+    font-weight:bold;
+    text-align:right;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  }
+
+  .login-container {
+    width: 400px;
+    background: rgba(176,0,0,0.9); /* leicht transparent rot, damit Hintergrund sichtbar bleibt */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    padding: 30px;
+    color:white;
+    z-index: 1;
+  }
+  
+  .login-container h1 {
+    margin:0 0 10px 0;
+    font-size: 28px;
+    text-align:center;
+  }
+  
+  .login-container p {
+    margin:0 0 20px 0;
+    text-align:center;
+    font-size: 14px;
+    color:#ffdddd;
+  }
+  
+  .login-container input[type="text"],
+  .login-container input[type="password"] {
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+  }
+  
+  .login-container button {
+    width:100%;
+    padding:10px;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    background:#e63946;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition: background 0.2s;
+  }
+  
+  .login-container button:hover {
+    background:#a4161a;
+  }
+  
+  .register {
+    margin-top:10px;
+    background:#b00000;
+    border:1px solid white;
+  }
+  
+  .register:hover {
+    background:#a4161a;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-text">Willkommen bei LifeInvader! Ich verkaufe gerne an RockstarGames meine email kappel.patrick@hak-graz.at</div>
+
+<div class="login-container">
+  <h1>LifeInvader</h1>
+  <p>Bitte melde dich an oder registriere dich.</p>
+  
+  <input type="text" placeholder="Benutzername" id="username">
+  <input type="password" placeholder="Passwort" id="password">
+  
+  <button id="loginBtn">Login</button>
+  <button class="register" id="registerBtn">Registrieren</button>
+</div>
+
+<script>
+  document.getElementById('loginBtn').addEventListener('click', () => {
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value.trim();
+    if(!username || !password){
+      alert("Bitte Benutzername und Passwort eingeben!");
+      return;
+    }
+    alert(`Login erfolgreich!\nBenutzername: ${username}`);
+  });
+
+  document.getElementById('registerBtn').addEventListener('click', () => {
+    alert("Hier könnte der Registrierungsprozess starten!");
+  });
+</script>
+
+</body>
+</html>
